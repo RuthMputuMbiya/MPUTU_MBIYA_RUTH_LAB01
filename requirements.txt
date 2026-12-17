@@ -1,0 +1,5 @@
+kedro>=1.0,<2.0
+boto3
+pyodbc
+python-dotenv
+pandas
