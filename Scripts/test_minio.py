@@ -1,4 +1,4 @@
-"""LAB-01 - Test de disponibilité de MinIO et des buckets Bronze / Silver / Gold.
+"""LAB-01 - Test de disponibilité de MinIO et des buckets Bronze/Silver/Gold.
 
 Les accès sont lus dans le fichier .env (jamais écrits dans le code).
 Usage : python Scripts/test_minio.py
@@ -25,7 +25,7 @@ s3 = boto3.client(
 
 try:
     existing = [b["Name"] for b in s3.list_buckets()["Buckets"]]
-except Exception as e:  # MinIO arrêté, mauvais endpoint ou mauvais identifiants
+except Exception as e:  # MinIO arrêté, mauvais endpoint ou identifiants
     print("[FAILED] MinIO inaccessible :", e)
     sys.exit(1)
 

@@ -22,7 +22,7 @@ Réseau VirtualBox (équivalent de VMware VMnet8/VMnet1) :
 ```
 MPUTU_MBIYA_RUTH_LAB01/
 ├── Rapport_LAB01.pdf          # rapport technique
-├── Screenshots/               # captures 01 à 14 (+ complements/)
+├── Screenshots/               # captures 01 à 14 (+ complements/, github/)
 ├── Scripts/
 │   ├── test_minio.py          # disponibilité de MinIO et des 3 buckets
 │   └── test_sqlserver.py      # connexion Python -> SQL Server (pyodbc)

@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "*.sql": "sql"
+    },
+    "cSpell.enabled": false,
+    "editor.detectIndentation": false,
+    "editor.tabSize": 4
+}

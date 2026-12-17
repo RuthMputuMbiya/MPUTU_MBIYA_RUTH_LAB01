@@ -33,7 +33,9 @@ print(f"Connexion à {host},{port} / base {database} / login {user} ...")
 try:
     with pyodbc.connect(connection_string) as conn:
         cursor = conn.cursor()
-        cursor.execute("SELECT @@SERVERNAME, DB_NAME(), SUSER_SNAME(), @@VERSION")
+        cursor.execute(
+            "SELECT @@SERVERNAME, DB_NAME(), SUSER_SNAME(), @@VERSION"
+        )
         server, db, login, version = cursor.fetchone()
         print("[SUCCESS] SQL Server connection successful")
         print(f"  Serveur : {server}")

@@ -1,10 +1,10 @@
 /* =====================================================================
-   LAB-01 - UPL Mining Data Platform
-   Création de la base UPL_DWH et du login ETL upl_etl
-   À exécuter dans SSMS, connecté à l'instance SQL Server Windows
-   avec un compte administrateur (authentification Windows).
-   Remplacer <MOT_DE_PASSE_FORT> avant exécution : ne jamais le publier.
-   ===================================================================== */
+    LAB-01 - UPL Mining Data Platform
+    Création de la base UPL_DWH et du login ETL upl_etl
+    À exécuter dans SSMS, connecté à l'instance SQL Server Windows
+    avec un compte administrateur (authentification Windows).
+    Remplacer <MOT_DE_PASSE_FORT> avant exécution : ne jamais le publier.
+    ===================================================================== */
 
 -- 1. Base de données de l'entrepôt
 IF DB_ID(N'UPL_DWH') IS NULL
@@ -15,8 +15,8 @@ GO
 IF NOT EXISTS (SELECT 1 FROM sys.server_principals WHERE name = N'upl_etl')
     CREATE LOGIN upl_etl
         WITH PASSWORD = N'<MOT_DE_PASSE_FORT>',
-             DEFAULT_DATABASE = UPL_DWH,
-             CHECK_POLICY = ON;
+        DEFAULT_DATABASE = UPL_DWH,
+        CHECK_POLICY = ON;
 GO
 
 -- 3. Utilisateur dans UPL_DWH et permissions prévues
