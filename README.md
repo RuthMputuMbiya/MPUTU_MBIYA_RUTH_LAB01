@@ -1,6 +1,7 @@
 # LAB-01 — UPL Mining Data Platform : Infrastructure Setup
 
-**Étudiante :** MPUTU MBIYA RUTH — Master 2, cours « Entrepôts de données », Université Protestante de Lubumbashi (UPL)
+**Étudiante :** MPUTU MBIYA RUTH (matricule 2022022060) — Master 2 MSI, Université Protestante de Lubumbashi (UPL)  
+**Cours :** Datawarehouse : Modélisation multidimensionnelle — **Prof.** Dahouda MWAMBA KASONGO
 
 Ce dépôt contient les scripts, fichiers de configuration et preuves du LAB-01 : configuration
 d'Ubuntu Server, de Python/Kedro, de MinIO, du réseau Ubuntu ↔ Windows et de SQL Server (base `UPL_DWH`).
@@ -22,6 +23,7 @@ Réseau VirtualBox (équivalent de VMware VMnet8/VMnet1) :
 ```
 MPUTU_MBIYA_RUTH_LAB01/
 ├── Rapport_LAB01.pdf          # rapport technique
+├── architecture_LAB01.drawio  # schéma de l'architecture (draw.io)
 ├── Screenshots/               # captures 01 à 14 (+ complements/, github/)
 ├── Scripts/
 │   ├── test_minio.py          # disponibilité de MinIO et des 3 buckets
@@ -32,6 +34,7 @@ MPUTU_MBIYA_RUTH_LAB01/
 ├── requirements.txt
 ├── .env.example               # noms des variables, sans secret
 ├── .gitignore                 # exclut .env, .venv_lab, data/
+├── .vscode/settings.json      # réglages VS Code (fichiers .sql en mode SQL)
 └── README.md
 ```
 
